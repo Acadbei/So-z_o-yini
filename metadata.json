@@ -1,0 +1,6 @@
+{
+  "name": "So‘z Topish",
+  "description": "O‘zbek tilida zamonaviy Hangman so‘z topish o‘yini — to‘liq oflayn, kategoriyalar va statistika bilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
